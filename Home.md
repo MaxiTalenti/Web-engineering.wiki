@@ -5,28 +5,28 @@
         1. Muchas personas utilizan Facebook y es una herramienta completamente integrada
         2. Facilidad de uso, permite a usuarios con pocos conocimientos tecnológicos interactuar con ella
         3. Consulta de eventos “tendencia” y “populares”
-** Desventajas:
-1. No permite consultar eventos en la “zona” donde se encuentra el usuario
-2. No permite calificar el evento
-3. En determinados casos el público destinatario no se encuentre en esta red social.
-* Calendario de Outlook:
-** Ventajas:
-1. Permite enviar por correo fechas y eventos que se agregan automáticamente al calendario de quien la recibe
-2. Permite indicar si se va asistir a la reunión o no.
-3. Envía recordatorios notificando el evento en un tiempo determinado
-** Desventajas:
-1. No permite una interacción dinámica y propia del evento, es por medio de correos
-2. No permite categorizar los eventos
-3. No permite consultar cuántos usuarios van a asistir
-* Calendario de Google
-** Ventajas:
-1. Permite indicar la ubicación del evento, lo que da la posibilidad de abrir dicha ubicación con Google Maps
-2. Sincroniza con Gmail y envía recordatorios.
-3. Permite integrar el evento a páginas de web, lo que facilita que otras personas puedan agregar el evento a su calendario
-** Desventajas:
-1. No permite conocer cuánta gente asistirá al evento
-2. No permite calificar el evento
-3. No permite realizar comentario sobre el mismo y que otras personas los vean
+     * Desventajas:
+        1. No permite consultar eventos en la “zona” donde se encuentra el usuario
+        2. No permite calificar el evento
+        3. En determinados casos el público destinatario no se encuentre en esta red social.
+   * Calendario de Outlook:
+     * Ventajas:
+        1. Permite enviar por correo fechas y eventos que se agregan automáticamente al calendario de quien la recibe
+        2. Permite indicar si se va asistir a la reunión o no.
+        3. Envía recordatorios notificando el evento en un tiempo determinado
+     * Desventajas:
+        1. No permite una interacción dinámica y propia del evento, es por medio de correos
+        2. No permite categorizar los eventos
+        3. No permite consultar cuántos usuarios van a asistir
+   * Calendario de Google
+     * Ventajas:
+        1. Permite indicar la ubicación del evento, lo que da la posibilidad de abrir dicha ubicación con Google Maps
+        2. Sincroniza con Gmail y envía recordatorios.
+        3. Permite integrar el evento a páginas de web, lo que facilita que otras personas puedan agregar el evento a su calendario
+     * Desventajas:
+        1. No permite conocer cuánta gente asistirá al evento
+        2. No permite calificar el evento
+        3. No permite realizar comentario sobre el mismo y que otras personas los vean
 
 3. Offline:
 * Publicidades Televisivas:
