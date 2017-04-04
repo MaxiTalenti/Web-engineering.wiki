@@ -62,49 +62,50 @@
 4. Usuario registrado: podrá crear, comentar y calificar eventos. Además de utilizar todas las consultas y opciones de filtración disponibles; así cómo reportar comentarios y eventos si cree que no cumplen con las normas del sitio.
 Usuario administrador: será el encargado de mantener el orden en el sitio teniendo la posibilidad de revisar los reportes. Podrá también generar nuevos administradores y/u otro tipo de usuarios.
 
-********************Perfil 1:********************
-* * * * * * * * * * Nombre: Jorge Espinoza .
-* * * * * * * * * * Edad: 25, soltero. 
-* * * * * * * * * * Dirección: Roca 245, Rafaela.
-* * * * * * * * * * Ocupación: Dueño de un café-bar.
-* * * * * * * * * * Sueldo: 5000 mensual. 
-* * * * * * * * * * Apasionado de los deportes de riesgo.
-* * * * * * * * * * Objetivos o metas: abrir sucursales de su negocio, aprender inglés .
-* * * * * * * * * * Otros intereses: Musica, lectura, viajar por europa. 
-* * * * * * * * * * Computación: uso cotidiano, no posee conocimientos de hardware avanzados. Usa su computadora para trabajar.
-* * * * * * * * * * Expectativas sobre el sitio: Como integrante de un grupo de jóvenes interesados en los deportes espera hallar información de eventos de esta categoría, como también  poder intercambiar opiniones con los otros usuarios y publicar futuros eventos que organizará.
+*Perfil 1:*
+* Nombre: Jorge Espinoza .
+* Edad: 25, soltero. 
+* Dirección: Roca 245, Rafaela.
+* Ocupación: Dueño de un café-bar.
+* Sueldo: 5000 mensual. 
+* Apasionado de los deportes de riesgo.
+* Objetivos o metas: abrir sucursales de su negocio, aprender inglés .
+* Otros intereses: Musica, lectura, viajar por europa. 
+* Computación: uso cotidiano, no posee conocimientos de hardware avanzados. Usa su computadora para trabajar.
+* Expectativas sobre el sitio: Como integrante de un grupo de jóvenes interesados en los deportes espera hallar información de eventos de esta categoría, como también  poder intercambiar opiniones con los otros usuarios y publicar futuros eventos que organizará.
 
-********************Perfil 2:********************
-* * * * * * * * * * Nombre: Walter Hermann 
-* * * * * * * * * * Edad: 40, casado. 
-* * * * * * * * * * Dirección: E. Lopez 4500, Santa Fe.
-* * * * * * * * * * Ocupación: Empleado.
-* * * * * * * * * * Sueldo: 2000 mensual. 
-* * * * * * * * * * Apasionado de los viajes en familia.
-* * * * * * * * * * Objetivos o metas: Independizarse económicamente y conocer nuevos lugares.
-* * * * * * * * * * Otros intereses: Fútbol, Basquet y ajedréz.
-* * * * * * * * * * Computación: Al trabajar en una oficina, utiliza diariamente la computadora para tareas administrativas.
-* * * * * * * * * * Expectativas sobre el sitio: hallar eventos cercanos que le interesen a toda su familia durante los viajes que realizan para poder asistir a ellos.
+*Perfil 2:*
+* Nombre: Walter Hermann 
+* Edad: 40, casado. 
+* Dirección: E. Lopez 4500, Santa Fe.
+* Ocupación: Empleado.
+* Sueldo: 2000 mensual. 
+* Apasionado de los viajes en familia.
+* Objetivos o metas: Independizarse económicamente y conocer nuevos lugares.
+* Otros intereses: Fútbol, Basquet y ajedréz.
+* Computación: Al trabajar en una oficina, utiliza diariamente la computadora para tareas administrativas.
+* Expectativas sobre el sitio: hallar eventos cercanos que le interesen a toda su familia durante los viajes que realizan para poder asistir a ellos.
 
-********************Perfil 3:********************
-* * * * * * * * * * Nombre: Lucía Espindola. 
-* * * * * * * * * * Edad: 48, casada. 
-* * * * * * * * * * Dirección: Urquiza 234, Sunchales.
-* * * * * * * * * * Ocupación: Organizador de eventos.
-* * * * * * * * * * Sueldo: 2000 mensual. 
-* * * * * * * * * * Disfruta de pasar momentos con su familia.
-* * * * * * * * * * Objetivos o metas: Crecer laboralmente.
-* * * * * * * * * * Otros intereses: Plantas y recorrer su país.
-* * * * * * * * * * Computación: Conocimiento básico.
-* * * * * * * * * * Expectativas sobre el sitio: como organizadora desea publicitar sus eventos para tener un mayor público y hacer de estos que sean más concurridos y conocidos.
+*Perfil 3:*
+* Nombre: Lucía Espindola. 
+* Edad: 48, casada. 
+* Dirección: Urquiza 234, Sunchales.
+* Ocupación: Organizador de eventos.
+* Sueldo: 2000 mensual. 
+* Disfruta de pasar momentos con su familia.
+* Objetivos o metas: Crecer laboralmente.
+* Otros intereses: Plantas y recorrer su país.
+* Computación: Conocimiento básico.
+* Expectativas sobre el sitio: como organizadora desea publicitar sus eventos para tener un mayor público y hacer de estos que sean más concurridos y conocidos.
 
-_________4. Escenario de uso 1:_________
+_4. Escenario de uso 1:_
 Un usuario no registrado se le permite acceder a la página principal y en ella visualizar los eventos utilizando los filtros, pero no puede realizar ninguna acción sobre los mismos. Para acceder a más acciones deberá registrarse ingresando con el botón ‘registrar’ a la planilla de registro escribiendo los datos necesarios.
 Escenario de uso 2:
 Un usuario registrado desea criticar un evento al que ha asistido, por tal motivo dentro de la página principal, busca el evento al que acudió y luego de ingresar a ver los detalles, decide su clasificación y da un comentario con respecto a su experiencia. Además de consultar otras críticas, va a reportar aquellas en dónde el contenido no sea apto para tal sitio.
 Escenario de uso 3:
 Un usuario administrador podrá ingresar al panel de administración estando previamente autenticado. En este, podrá realizar cualquier acción sobre los usuarios existentes o crear nuevo a partir de información ya obtenida. También podrá gestionar reportes, incidencias y destacar eventos.
-_________6. Licencia: MIT License_________
+
+_6. Licencia: MIT License_
 1. Condiciones, la condición es que la nota de copyright y la parte de los derechos se incluya en todas las copias o partes sustanciales del Software. Esta es la condición que invalidaría la licencia en caso de no cumplirse.
 2. Derechos, los derechos son muchos: sin restricciones; incluyendo usar, copiar, modificar, integrar con otro Software, publicar, sublicenciar o vender copias del Software, y además permitir a las personas a las que se les entregue el Software hacer lo mismo.
 3. Limitación de responsabilidad, finalmente se tiene un disclaimer o nota de limitación de la responsabilidad habitual en este tipo de licencias.
