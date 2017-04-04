@@ -1,7 +1,7 @@
 1. Aplicación Web que permite a usuarios crear y compartir eventos, brindar detalles del mismo y especificar lugar y horarios. Además brinda la posibilidad de buscar eventos de interés filtrando por cercanía y por temática deseada. Se espera que esta aplicación brinde información sobre posibles acontecimientos de interés para quienes accedan a ella.
-2. Online:
-* Eventos de Facebook:
-** Ventajas:
+* Online:
+* * Eventos de Facebook:
+* * * Ventajas:
 2. Muchas personas utilizan Facebook y es una herramienta completamente integrada
 3. Facilidad de uso, permite a usuarios con pocos conocimientos tecnológicos interactuar con ella
 4. Consulta de eventos “tendencia” y “populares”
