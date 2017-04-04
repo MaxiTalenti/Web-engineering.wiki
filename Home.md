@@ -28,35 +28,35 @@
         2. No permite calificar el evento
         3. No permite realizar comentario sobre el mismo y que otras personas los vean
 
-3. Offline:
-* Publicidades Televisivas:
-** Ventajas:
-1. Gran cantidad de público, por ser un medio de comunicación masivo.
-2. Gran contenido audio-visual.
-3. El mensaje se puede repetir continuamente.
-** Desventajas:
-1. Mucha gente cambia de canal durante la tanda comercial, o la utiliza como "tiempo de recreo" para realizar otra actividad antes de que su programa vuelva a emitirse
-2. No se puede acceder en cualquier momento.
-3. No se puede generar un intercambio de opiniones.
+* Offline:
+  * Publicidades Televisivas:
+    * Ventajas:
+      1. Gran cantidad de público, por ser un medio de comunicación masivo.
+      2. Gran contenido audio-visual.
+      3. El mensaje se puede repetir continuamente.
+    * Desventajas:
+      1. Mucha gente cambia de canal durante la tanda comercial, o la utiliza como "tiempo de recreo" para realizar otra actividad antes de que su programa vuelva a emitirse
+      2. No se puede acceder en cualquier momento.
+      3. No se puede generar un intercambio de opiniones.
 
 * Comunicación oral cara a cara:
-** Ventajas:
-1. La retroalimentación es inmediata.
-2. Se pueden percibir señales no verbales que tal vez de otra forma no, es mejor para transmitir emociones y sentimientos. 
-3. Se puede expresar mejor lo que se quiere decir.
-** Desventajas:
-1. Es efímera, la información se olvida fácilmente.
-2. Limitaciones en cuanto a opiniones y experiencias de otras personas.
-3. Se pueden cometer muchos errores, debido a que se usa vocabulario con significados y pronunciación incorrectos; se dicen frases incompletas, repeticiones, redundancias, etc.
+  * Ventajas:
+    1. La retroalimentación es inmediata.
+    2. Se pueden percibir señales no verbales que tal vez de otra forma no, es mejor para transmitir emociones y sentimientos. 
+    3. Se puede expresar mejor lo que se quiere decir.
+  * Desventajas:
+    1. Es efímera, la información se olvida fácilmente.
+    2. Limitaciones en cuanto a opiniones y experiencias de otras personas.
+    3. Se pueden cometer muchos errores, debido a que se usa vocabulario con significados y pronunciación incorrectos; se dicen frases incompletas, repeticiones, redundancias, etc.
 * Revistas
-** Ventajas:
-1. La capacidad de las revistas de alcanzar a las audiencias especializadas.
-2. Las revistas tienen un alto nivel de impacto en el público.
-3. Las revistas contiene mayor contenido para el lector.
-** Desventajas:
-1. Es dificultoso su alcance debido a su formato papel.
-2. La publicidad en revistas tienen un costo alto.
-3. Las publicidades son fácilmente ignoradas.
+  * Ventajas:
+    1. La capacidad de las revistas de alcanzar a las audiencias especializadas.
+    2. Las revistas tienen un alto nivel de impacto en el público.
+    3. Las revistas contiene mayor contenido para el lector.  
+  * Desventajas:
+    1. Es dificultoso su alcance debido a su formato papel.
+    2. La publicidad en revistas tienen un costo alto.
+    3. Las publicidades son fácilmente ignoradas.
 
 3. Usuario no registrado: podrá consultar los eventos pero no se le permitirá ver los comentarios sobre el mismo. También podrá utilizar búsquedas.
 4. Usuario registrado: podrá crear, comentar y calificar eventos. Además de utilizar todas las consultas y opciones de filtración disponibles; así cómo reportar comentarios y eventos si cree que no cumplen con las normas del sitio.
