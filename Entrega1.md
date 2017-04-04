@@ -1,5 +1,5 @@
 1. Aplicación Web que permite a usuarios crear y compartir eventos, brindar detalles del mismo y especificar lugar y horarios. Además brinda la posibilidad de buscar eventos de interés filtrando por cercanía y por temática deseada. Se espera que esta aplicación brinde información sobre posibles acontecimientos de interés para quienes accedan a ella.
-* Online:
+* **Online**:
   * Eventos de Facebook:
      * Ventajas:
         1. Muchas personas utilizan Facebook y es una herramienta completamente integrada
@@ -28,7 +28,7 @@
         2. No permite calificar el evento
         3. No permite realizar comentario sobre el mismo y que otras personas los vean
 
-* Offline:
+* **Offline**:
   * Publicidades Televisivas:
     * Ventajas:
       1. Gran cantidad de público, por ser un medio de comunicación masivo.
@@ -98,7 +98,9 @@ Usuario administrador: será el encargado de mantener el orden en el sitio tenie
 * Computación: Conocimiento básico.
 * Expectativas sobre el sitio: como organizadora desea publicitar sus eventos para tener un mayor público y hacer de estos que sean más concurridos y conocidos.
 
-**4. Escenario de uso 1:**
+4. Escenarios de uso:
+
+**Escenario de uso 1:**
 Un usuario no registrado se le permite acceder a la página principal y en ella visualizar los eventos utilizando los filtros, pero no puede realizar ninguna acción sobre los mismos. Para acceder a más acciones deberá registrarse ingresando con el botón ‘registrar’ a la planilla de registro escribiendo los datos necesarios.
 
 **Escenario de uso 2:**
@@ -109,7 +111,8 @@ Un usuario registrado desea criticar un evento al que ha asistido, por tal motiv
 
 Un usuario administrador podrá ingresar al panel de administración estando previamente autenticado. En este, podrá realizar cualquier acción sobre los usuarios existentes o crear nuevo a partir de información ya obtenida. También podrá gestionar reportes, incidencias y destacar eventos.
 
-_6. Licencia: MIT License_
+**6. Licencia: MIT License**
+
 1. Condiciones, la condición es que la nota de copyright y la parte de los derechos se incluya en todas las copias o partes sustanciales del Software. Esta es la condición que invalidaría la licencia en caso de no cumplirse.
 2. Derechos, los derechos son muchos: sin restricciones; incluyendo usar, copiar, modificar, integrar con otro Software, publicar, sublicenciar o vender copias del Software, y además permitir a las personas a las que se les entregue el Software hacer lo mismo.
 3. Limitación de responsabilidad, finalmente se tiene un disclaimer o nota de limitación de la responsabilidad habitual en este tipo de licencias.
