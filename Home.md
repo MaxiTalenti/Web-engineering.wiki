@@ -39,24 +39,24 @@
       2. No se puede acceder en cualquier momento.
       3. No se puede generar un intercambio de opiniones.
 
-* Comunicación oral cara a cara:
-  * Ventajas:
-    1. La retroalimentación es inmediata.
-    2. Se pueden percibir señales no verbales que tal vez de otra forma no, es mejor para transmitir emociones y sentimientos. 
-    3. Se puede expresar mejor lo que se quiere decir.
-  * Desventajas:
-    1. Es efímera, la información se olvida fácilmente.
-    2. Limitaciones en cuanto a opiniones y experiencias de otras personas.
-    3. Se pueden cometer muchos errores, debido a que se usa vocabulario con significados y pronunciación incorrectos; se dicen frases incompletas, repeticiones, redundancias, etc.
-* Revistas
-  * Ventajas:
-    1. La capacidad de las revistas de alcanzar a las audiencias especializadas.
-    2. Las revistas tienen un alto nivel de impacto en el público.
-    3. Las revistas contiene mayor contenido para el lector.  
-  * Desventajas:
-    1. Es dificultoso su alcance debido a su formato papel.
-    2. La publicidad en revistas tienen un costo alto.
-    3. Las publicidades son fácilmente ignoradas.
+  * Comunicación oral cara a cara:
+    * Ventajas:
+      1. La retroalimentación es inmediata.
+      2. Se pueden percibir señales no verbales que tal vez de otra forma no, es mejor para transmitir emociones y sentimientos. 
+      3. Se puede expresar mejor lo que se quiere decir.
+    * Desventajas:
+      1. Es efímera, la información se olvida fácilmente.
+      2. Limitaciones en cuanto a opiniones y experiencias de otras personas.
+      3. Se pueden cometer muchos errores, debido a que se usa vocabulario con significados y pronunciación incorrectos; se dicen frases incompletas, repeticiones, redundancias, etc.
+  * Revistas
+    * Ventajas:
+      1. La capacidad de las revistas de alcanzar a las audiencias especializadas.
+      2. Las revistas tienen un alto nivel de impacto en el público.
+      3. Las revistas contiene mayor contenido para el lector.  
+    * Desventajas:
+      1. Es dificultoso su alcance debido a su formato papel.
+      2. La publicidad en revistas tienen un costo alto.
+      3. Las publicidades son fácilmente ignoradas.
 
 3. Usuario no registrado: podrá consultar los eventos pero no se le permitirá ver los comentarios sobre el mismo. También podrá utilizar búsquedas.
 4. Usuario registrado: podrá crear, comentar y calificar eventos. Además de utilizar todas las consultas y opciones de filtración disponibles; así cómo reportar comentarios y eventos si cree que no cumplen con las normas del sitio.
@@ -100,9 +100,9 @@ Usuario administrador: será el encargado de mantener el orden en el sitio tenie
 
 _4. Escenario de uso 1:_
 Un usuario no registrado se le permite acceder a la página principal y en ella visualizar los eventos utilizando los filtros, pero no puede realizar ninguna acción sobre los mismos. Para acceder a más acciones deberá registrarse ingresando con el botón ‘registrar’ a la planilla de registro escribiendo los datos necesarios.
-Escenario de uso 2:
+_Escenario de uso 2:_
 Un usuario registrado desea criticar un evento al que ha asistido, por tal motivo dentro de la página principal, busca el evento al que acudió y luego de ingresar a ver los detalles, decide su clasificación y da un comentario con respecto a su experiencia. Además de consultar otras críticas, va a reportar aquellas en dónde el contenido no sea apto para tal sitio.
-Escenario de uso 3:
+_Escenario de uso 3:_
 Un usuario administrador podrá ingresar al panel de administración estando previamente autenticado. En este, podrá realizar cualquier acción sobre los usuarios existentes o crear nuevo a partir de información ya obtenida. También podrá gestionar reportes, incidencias y destacar eventos.
 
 _6. Licencia: MIT License_
