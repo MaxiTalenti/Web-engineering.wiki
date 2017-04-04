@@ -98,11 +98,15 @@ Usuario administrador: será el encargado de mantener el orden en el sitio tenie
 * Computación: Conocimiento básico.
 * Expectativas sobre el sitio: como organizadora desea publicitar sus eventos para tener un mayor público y hacer de estos que sean más concurridos y conocidos.
 
-_4. Escenario de uso 1:_
+**4. Escenario de uso 1:**
 Un usuario no registrado se le permite acceder a la página principal y en ella visualizar los eventos utilizando los filtros, pero no puede realizar ninguna acción sobre los mismos. Para acceder a más acciones deberá registrarse ingresando con el botón ‘registrar’ a la planilla de registro escribiendo los datos necesarios.
-_Escenario de uso 2:_
+
+**Escenario de uso 2:**
+
 Un usuario registrado desea criticar un evento al que ha asistido, por tal motivo dentro de la página principal, busca el evento al que acudió y luego de ingresar a ver los detalles, decide su clasificación y da un comentario con respecto a su experiencia. Además de consultar otras críticas, va a reportar aquellas en dónde el contenido no sea apto para tal sitio.
-_Escenario de uso 3:_
+
+**Escenario de uso 3:**
+
 Un usuario administrador podrá ingresar al panel de administración estando previamente autenticado. En este, podrá realizar cualquier acción sobre los usuarios existentes o crear nuevo a partir de información ya obtenida. También podrá gestionar reportes, incidencias y destacar eventos.
 
 _6. Licencia: MIT License_
