@@ -59,7 +59,7 @@
       3. Las publicidades son fácilmente ignoradas.
 
 3. Usuario no registrado: podrá consultar los eventos pero no se le permitirá ver los comentarios sobre el mismo. También podrá utilizar búsquedas.
-4. Usuario registrado: podrá crear, comentar y calificar eventos. Además de utilizar todas las consultas y opciones de filtración disponibles; así cómo reportar comentarios y eventos si cree que no cumplen con las normas del sitio.
+Usuario registrado: podrá crear, comentar y calificar eventos. Además de utilizar todas las consultas y opciones de filtración disponibles; así cómo reportar comentarios y eventos si cree que no cumplen con las normas del sitio.
 Usuario administrador: será el encargado de mantener el orden en el sitio teniendo la posibilidad de revisar los reportes. Podrá también generar nuevos administradores y/u otro tipo de usuarios.
 
 *Perfil 1:*
