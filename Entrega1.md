@@ -102,7 +102,7 @@ viajero frecuente: recorre muchas ciudades asisitiendo a cuanto evento le sea po
 4. Escenarios de uso:
 
 **Escenario de uso 1:**
-Un usuario no registrado se le permite acceder a la página principal y en ella visualizar los eventos utilizando los filtros, pero no puede realizar ninguna acción sobre los mismos. Para acceder a más acciones deberá registrarse ingresando con el botón ‘registrar’ a la planilla de registro escribiendo los datos necesarios.
+Un usuario no registrado desea indicar que va a asistir a un evento. Por tal motivo debe ingresar a la opción "Registrarse" en el menú principal, colocar sus datos personales y finalizar el registro. Luego debe ingresar a la página principal y buscar el evento deseado.
 
 **Escenario de uso 2:**
 
@@ -110,7 +110,7 @@ Un usuario registrado desea criticar un evento al que ha asistido, por tal motiv
 
 **Escenario de uso 3:**
 
-Un usuario administrador podrá ingresar al panel de administración estando previamente autenticado. En este, podrá realizar cualquier acción sobre los usuarios existentes o crear nuevo a partir de información ya obtenida. También podrá gestionar reportes, incidencias y destacar eventos.
+Un usuario administrador quiere dar de baja a un usuario. Para ello debe ingresar al menú de usuarios, buscar el usuario indicado y seleccionar la opción "Eliminar"
 
 **6. Licencia: MIT License**
 
