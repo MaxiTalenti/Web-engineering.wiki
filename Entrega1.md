@@ -1,4 +1,4 @@
-1. Aplicación Web que permite a usuarios crear y compartir eventos, brindar detalles del mismo y especificar lugar y horarios. Además brinda la posibilidad de buscar eventos de interés filtrando por cercanía y por temática deseada. Se espera que esta aplicación brinde información sobre posibles acontecimientos de interés para quienes accedan a ella.
+1. Aplicación Web que permite a usuarios crear y compartir eventos, brindar detalles del mismo y especificar lugar y horarios. Además brinda la posibilidad de buscar eventos de interés filtrando por cercanía y por temática deseada. La aplicación brindará la posibilidad de consultar informacion histórica de dicho evento, es decir, en caso de que sea un evento que se lleva a cabo por ejemplo una vez por año, los usuario podrán consultar opiniones y puntuación de las anteriores ediciones. Se espera que esta aplicación brinde información sobre posibles acontecimientos de interés para quienes accedan a ella, como asi tambien la posibilidad de opinar y puntuar sobre la experiencia en el mismo. 
 2.
 * **Online**:
   * Eventos de Facebook:
@@ -59,9 +59,9 @@
       2. La publicidad en revistas tienen un costo alto.
       3. Las publicidades son fácilmente ignoradas.
 
-3. Usuario no registrado: podrá consultar los eventos pero no se le permitirá ver los comentarios sobre el mismo. También podrá utilizar búsquedas.
-Usuario registrado: podrá crear, comentar y calificar eventos. Además de utilizar todas las consultas y opciones de filtración disponibles; así cómo reportar comentarios y eventos si cree que no cumplen con las normas del sitio.
-Usuario administrador: será el encargado de mantener el orden en el sitio teniendo la posibilidad de revisar los reportes. Podrá también generar nuevos administradores y/u otro tipo de usuarios.
+3. visitante: le gusta mantenerse informado sobre los acontecimientos que se llevan a cabo en su ciudad. Observa los comentarios y las puntuaciones.
+viajero ocacional: visita una ciudad y desea informarse sobre eventos en la misma.
+viajero frecuente: recorre muchas ciudades asisitiendo a cuanto evento le sea posible. Comenta y puntúa cada uno de ellos.
 
 *Perfil 1:*
 * Nombre: Jorge Espinoza .
