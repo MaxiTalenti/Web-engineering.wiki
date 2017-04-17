@@ -102,7 +102,7 @@ viajero frecuente: recorre muchas ciudades asisitiendo a cuanto evento le sea po
 4. Escenarios de uso:
 
 **Escenario de uso 1:**
-Un usuario no registrado desea indicar que va a asistir a un evento. Por tal motivo debe ingresar a la opción "Registrarse" en el menú principal, colocar sus datos personales y finalizar el registro. Luego debe ingresar a la página principal y buscar el evento deseado.
+Un usuario registrado desea consutar los eventos cercanos a su ubicación. Para esto debe acceder en el menú principal a la opcion "Mapa". Debe aceptar compartir su ubicación.
 
 **Escenario de uso 2:**
 
