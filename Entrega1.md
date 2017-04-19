@@ -113,9 +113,14 @@ Un usuario registrado desea criticar un evento al que ha asistido, por tal motiv
 
 Un usuario ingresa a consultar la información histórica de un evento (ediciones anteriores del mismo) para leer comentarios y puntuaciones, y asi poder decidir si asiste a la edición próxima. Para eso debe ingresar al menu de Eventos y hacer click en la opción Consultar. Allí debe buscar el evento e ingresar a consultar sus detalles. Tambien puede ingresar a la edición próxima del evento y seleccionar la opción Consultar ediciones anteriores.
 
-**6. Licencia: MIT License**
+**6. Licencia sobre la aplicación: MIT License**
 
 1. Condiciones, la condición es que la nota de copyright y la parte de los derechos se incluya en todas las copias o partes sustanciales del Software. Esta es la condición que invalidaría la licencia en caso de no cumplirse.
 2. Derechos, los derechos son muchos: sin restricciones; incluyendo usar, copiar, modificar, integrar con otro Software, publicar, sublicenciar o vender copias del Software, y además permitir a las personas a las que se les entregue el Software hacer lo mismo.
 3. Limitación de responsabilidad, finalmente se tiene un disclaimer o nota de limitación de la responsabilidad habitual en este tipo de licencias.
+
+Para el contenido que cree la comunidad, aplicaremos la licencia de Creative Commons CC BY-NC-ND, esta tiene las siguientes características:
+- Reconocimiento — Debe reconocer adecuadamente la autoría, proporcionar un enlace a la licencia e indicar si se han realizado cambios<. Puede hacerlo de cualquier manera razonable, pero no de una manera que sugiera que tiene el apoyo del licenciador o lo recibe por el uso que hace.
+- NoComercial — No puede utilizar el material para una finalidad comercial.
+- SinObraDerivada — Si remezcla, transforma o crea a partir del material, no puede difundir el material modificado.
 
