@@ -28,6 +28,15 @@
         1. No permite conocer cuánta gente asistirá al evento
         2. No permite calificar el evento
         3. No permite realizar comentario sobre el mismo y que otras personas los vean
+   * Eventbrite Argentina
+     * Ventajas:
+        1. Permite crear eventos, y además vender entradas para los mismos.
+        2. Es multiplataforma.
+        3. Brinda recomendaciones que se deben de tener en cuenta antes, durante y post evento.
+     * Desventajas:
+        1. Si se desea vender la entrada por tarjeta de crédito existen los impuestos correspondientes.
+        2. Para acceder a más funcionalidades se debe adquirir una versión paga.
+        3. Solo los invitados registrados pueden recibir invitación.
 
 * **Offline**:
   * Publicidades Televisivas:
