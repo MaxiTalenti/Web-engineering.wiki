@@ -60,9 +60,9 @@
       3. Las publicidades son fácilmente ignoradas.
 
 3. 
-*visitante: le gusta mantenerse informado sobre los acontecimientos que se llevan a cabo en su ciudad. Observa los comentarios y las puntuaciones.
-*viajero ocacional: visita una ciudad y desea informarse sobre eventos en la misma. Puntúa su experiencia, pero no realiza comentarios sobre la misma.
-*viajero frecuente: recorre muchas ciudades asisitiendo a cuanto evento le sea posible. Comenta y puntúa cada uno de ellos. Se mantiene activo y comparte experiencias y sensaciones de cada evento.
+* visitante: le gusta mantenerse informado sobre los acontecimientos que se llevan a cabo en su ciudad. Observa los comentarios y las puntuaciones.
+* viajero ocacional: visita una ciudad y desea informarse sobre eventos en la misma. Puntúa su experiencia, pero no realiza comentarios sobre la misma.
+* viajero frecuente: recorre muchas ciudades asisitiendo a cuanto evento le sea posible. Comenta y puntúa cada uno de ellos. Se mantiene activo y comparte experiencias y sensaciones de cada evento.
 
 *Perfil 1:*
 * Nombre: Jorge Espinoza .
@@ -103,7 +103,7 @@
 4. Escenarios de uso:
 
 **Escenario de uso 1:**
-Un usuario registrado desea consutar los eventos cercanos a su ubicación. Para esto debe acceder en el menú principal a la opcion "Mapa". Debe aceptar compartir su ubicación.
+Un usuario registrado desea consutar los eventos cercanos a su ubicación. Para esto debe acceder en el menú principal a la opcion "Mapa". Debe aceptar compartir su ubicación en el navegador. Luego filtra según sus intereses.
 
 **Escenario de uso 2:**
 
@@ -111,7 +111,7 @@ Un usuario registrado desea criticar un evento al que ha asistido, por tal motiv
 
 **Escenario de uso 3:**
 
-Un usuario administrador quiere dar de baja a un usuario. Para ello debe ingresar al menú de usuarios, buscar el usuario indicado y seleccionar la opción "Eliminar"
+Un usuario ingresa a consultar la información histórica de un evento (ediciones anteriores del mismo) para leer comentarios y puntuaciones, y asi poder decidir si asiste a la edición próxima. Para eso debe ingresar al menu de Eventos y hacer click en la opción Consultar. Allí debe buscar el evento e ingresar a consultar sus detalles. Tambien puede ingresar a la edición próxima del evento y seleccionar la opción Consultar ediciones anteriores.
 
 **6. Licencia: MIT License**
 
