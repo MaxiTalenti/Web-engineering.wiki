@@ -59,9 +59,10 @@
       2. La publicidad en revistas tienen un costo alto.
       3. Las publicidades son fácilmente ignoradas.
 
-3. visitante: le gusta mantenerse informado sobre los acontecimientos que se llevan a cabo en su ciudad. Observa los comentarios y las puntuaciones.
-viajero ocacional: visita una ciudad y desea informarse sobre eventos en la misma. Puntúa su experiencia, pero no realiza comentarios sobre la misma.
-viajero frecuente: recorre muchas ciudades asisitiendo a cuanto evento le sea posible. Comenta y puntúa cada uno de ellos.
+3. 
+*visitante: le gusta mantenerse informado sobre los acontecimientos que se llevan a cabo en su ciudad. Observa los comentarios y las puntuaciones.
+*viajero ocacional: visita una ciudad y desea informarse sobre eventos en la misma. Puntúa su experiencia, pero no realiza comentarios sobre la misma.
+*viajero frecuente: recorre muchas ciudades asisitiendo a cuanto evento le sea posible. Comenta y puntúa cada uno de ellos. Se mantiene activo y comparte experiencias y sensaciones de cada evento.
 
 *Perfil 1:*
 * Nombre: Jorge Espinoza .
