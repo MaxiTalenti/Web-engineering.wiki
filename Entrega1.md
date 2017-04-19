@@ -19,15 +19,6 @@
         1. No permite una interacción dinámica y propia del evento, es por medio de correos
         2. No permite categorizar los eventos
         3. No permite consultar cuántos usuarios van a asistir
-   * Calendario de Google
-     * Ventajas:
-        1. Permite indicar la ubicación del evento, lo que da la posibilidad de abrir dicha ubicación con Google Maps
-        2. Sincroniza con Gmail y envía recordatorios.
-        3. Permite integrar el evento a páginas de web, lo que facilita que otras personas puedan agregar el evento a su calendario
-     * Desventajas:
-        1. No permite conocer cuánta gente asistirá al evento
-        2. No permite calificar el evento
-        3. No permite realizar comentario sobre el mismo y que otras personas los vean
    * Eventbrite Argentina
      * Ventajas:
         1. Permite crear eventos, y además vender entradas para los mismos.
