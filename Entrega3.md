@@ -14,10 +14,13 @@ Si un evento recibe más de x denuncias por parte de otros usuarios pasa a “Re
 Un evento puede pasar a “Eliminado” por acción del mismo usuario o moderador. Y “Bloqueado” por el moderador en el caso de no ser una aplicación apropiada para el sitio.
 
 **_Flujos de páginas para crear contenido_**
+
 ![Flujos de páginas para crear contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Crear%20Evento.PNG?raw=true)
 
 **_Flujos de páginas para modificar contenido_**
+
 ![Flujos de páginas para modificar contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Editar%20Evento.PNG?raw=true)
 
 **_Flujos de páginas para eliminar contenido_**
+
 ![Flujos de páginas para eliminar contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Eliminar%20Evento.PNG?raw=true)
