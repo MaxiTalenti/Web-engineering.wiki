@@ -1,4 +1,4 @@
-1. Aplicación Web que permite a usuarios crear y compartir eventos, brindar detalles del mismo y especificar lugar y horarios. Además brinda la posibilidad de buscar eventos de interés filtrando por cercanía y por temática deseada. La aplicación brindará la posibilidad de consultar informacion histórica de dicho evento, es decir, en caso de que sea un evento que se lleva a cabo por ejemplo una vez por año, los usuario podrán consultar opiniones y puntuación de las anteriores ediciones. Se espera que esta aplicación brinde información sobre posibles acontecimientos de interés para quienes accedan a ella, como asi tambien la posibilidad de opinar y puntuar sobre la experiencia en el mismo. 
+1. Aplicación Web que permite a usuarios crear y compartir eventos, brindar detalles del mismo y especificar lugar y horarios. Además brinda la posibilidad de buscar eventos de interés filtrando por cercanía y por temática deseada. La aplicación brindará la posibilidad de consultar información histórica de dicho evento, es decir, en caso de que sea un evento que se lleva a cabo por ejemplo una vez por año, los usuario podrán consultar opiniones y puntuación de las anteriores ediciones. Se espera que esta aplicación brinde información sobre posibles acontecimientos de interés para quienes accedan a ella, como así también la posibilidad de opinar y puntuar sobre la experiencia en el mismo. 
 2.
 * **Online**:
   * Eventos de Facebook:
@@ -60,9 +60,10 @@
       3. Las publicidades son fácilmente ignoradas.
 
 3. 
-* visitante: le gusta mantenerse informado sobre los acontecimientos que se llevan a cabo en su ciudad. Observa los comentarios y las puntuaciones.
-* viajero ocacional: visita una ciudad y desea informarse sobre eventos en la misma. Puntúa su experiencia, pero no realiza comentarios sobre la misma.
-* viajero frecuente: recorre muchas ciudades asisitiendo a cuanto evento le sea posible. Comenta y puntúa cada uno de ellos. Se mantiene activo y comparte experiencias y sensaciones de cada evento.
+* Visitante: le gusta mantenerse informado sobre los acontecimientos que se llevan a cabo en su ciudad. Observa los comentarios y las puntuaciones.
+* Viajero ocasional: visita una ciudad y desea informarse sobre eventos en la misma. Puntúa su experiencia, pero no realiza comentarios sobre la misma.
+* Viajero frecuente: recorre muchas ciudades asistiendo a cuanto evento le sea posible. Comenta y puntúa cada uno de ellos. Se mantiene activo y comparte experiencias y sensaciones de cada evento.
+* Creador: este usuario se encuentra interesado en publicar sus eventos en la página, ademas de observar la interacción de los demás usuarios con el mismo.
 
 *Perfil 1:*
 * Nombre: Jorge Espinoza .
@@ -84,7 +85,7 @@
 * Sueldo: 2000 mensual. 
 * Apasionado de los viajes en familia.
 * Objetivos o metas: Independizarse económicamente y conocer nuevos lugares.
-* Otros intereses: Fútbol, Basquet y ajedréz.
+* Otros intereses: Fútbol, Basquet y ajedrez.
 * Computación: Al trabajar en una oficina, utiliza diariamente la computadora para tareas administrativas.
 * Expectativas sobre el sitio: hallar eventos cercanos que le interesen a toda su familia durante los viajes que realizan para poder asistir a ellos.
 
@@ -103,15 +104,14 @@
 4. Escenarios de uso:
 
 **Escenario de uso 1:**
-Un usuario registrado desea consutar los eventos cercanos a su ubicación. Para esto debe acceder en el menú principal a la opcion "Mapa". Debe aceptar compartir su ubicación en el navegador. Luego filtra según sus intereses.
+Un usuario registrado desea consultar los eventos cercanos a su ubicación. Para esto debe acceder en el menú principal a la opción "Mapa". Debe aceptar compartir su ubicación en el navegador. Luego filtra según sus intereses.
 
 **Escenario de uso 2:**
 
 Un usuario registrado desea criticar un evento al que ha asistido, por tal motivo dentro de la página principal, busca el evento al que acudió y luego de ingresar a ver los detalles, decide su clasificación y da un comentario con respecto a su experiencia. Además de consultar otras críticas, va a reportar aquellas en dónde el contenido no sea apto para tal sitio.
 
 **Escenario de uso 3:**
-
-Un usuario ingresa a consultar la información histórica de un evento (ediciones anteriores del mismo) para leer comentarios y puntuaciones, y asi poder decidir si asiste a la edición próxima. Para eso debe ingresar al menu de Eventos y hacer click en la opción Consultar. Allí debe buscar el evento e ingresar a consultar sus detalles. Tambien puede ingresar a la edición próxima del evento y seleccionar la opción Consultar ediciones anteriores.
+Un usuario registrado desea publicar un evento, por lo que ingresa al menú "Eventos" y hace click en la opción "Nuevo", es redirigido a la pagina de creación donde debe completar los datos de dicho evento, para finalizar presiona "Crear" generando el nuevo evento. 
 
 **6. Licencia sobre la aplicación: MIT License**
 
