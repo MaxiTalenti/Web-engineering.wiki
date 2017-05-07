@@ -104,6 +104,7 @@
 4. Escenarios de uso:
 
 **Escenario de uso 1:**
+
 Un usuario registrado desea consultar los eventos cercanos a su ubicación. Para esto debe acceder en el menú principal a la opción "Mapa". Debe aceptar compartir su ubicación en el navegador. Luego filtra según sus intereses.
 
 **Escenario de uso 2:**
@@ -111,6 +112,7 @@ Un usuario registrado desea consultar los eventos cercanos a su ubicación. Para
 Un usuario registrado desea criticar un evento al que ha asistido, por tal motivo dentro de la página principal, busca el evento al que acudió y luego de ingresar a ver los detalles, decide su clasificación y da un comentario con respecto a su experiencia. Además de consultar otras críticas, va a reportar aquellas en dónde el contenido no sea apto para tal sitio.
 
 **Escenario de uso 3:**
+
 Un usuario registrado desea publicar un evento, por lo que ingresa al menú "Eventos" y hace click en la opción "Nuevo", es redirigido a la pagina de creación donde debe completar los datos de dicho evento, para finalizar presiona "Crear" generando el nuevo evento. 
 
 **6. Licencia sobre la aplicación: MIT License**
