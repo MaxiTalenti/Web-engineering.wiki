@@ -1,5 +1,5 @@
 ### Modelo de datos de contenido
-![Modelo de datos](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Modelo%20de%20Datos.PNG?raw=true)
+![Modelo de datos](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Modelo%20de%20datos%20v2.png)
 --
 
 ### Flujos de estados y páginas de contenido
