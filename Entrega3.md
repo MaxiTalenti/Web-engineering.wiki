@@ -11,7 +11,7 @@ Cuando se crea un evento éste se inicia en estado “Inhabilitado”, si la pub
 
 Si un evento recibe más de x denuncias por parte de otros usuarios pasa a “Reportado”, el mismo puede volver a “Habilitado” por acción del Moderador. 
 
-Un evento puede pasar a “Eliminado” por acción del mismo usuario o moderador. Y “Bloqueado” por el moderador en el caso de no ser una aplicación apropiada para el sitio.
+Un evento puede pasar a “Eliminado” por acción del mismo usuario o moderador. Y “Bloqueado” por el moderador en el caso de no ser una publicación apropiada para el sitio.
 
 **_Flujos de páginas para crear contenido_**
 
