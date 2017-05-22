@@ -5,7 +5,7 @@
 ### Flujos de estados y páginas de contenido
 **_Flujo de estados del contenido_**
 
-![Flujo de estados del contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Flujo%20de%20estados%20de%20Eventos.PNG?raw=true)
+![Flujo de estados del contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Fluejo%20de%20Estados%20de%20Eventos%20v2.png)
 
 Cuando se crea un evento éste se inicia en estado “Inhabilitado”, si la publicación se encuentra entre las x primeras creaciones del usuario el administrador debe de habilitar el evento, caso contrario pasará a estado “Habilitado” de forma automática.
 
@@ -15,12 +15,12 @@ Un evento puede pasar a “Eliminado” por acción del mismo usuario o moderado
 
 **_Flujos de páginas para crear contenido_**
 
-![Flujos de páginas para crear contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Crear%20Evento.PNG?raw=true)
+![Flujos de páginas para crear contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Crear%20Evento%20v2.png)
 
 **_Flujos de páginas para modificar contenido_**
 
-![Flujos de páginas para modificar contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Editar%20Evento.PNG?raw=true)
+![Flujos de páginas para modificar contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Editar%20Evento%20v2.png)
 
 **_Flujos de páginas para eliminar contenido_**
 
-![Flujos de páginas para eliminar contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Eliminar%20Evento.PNG?raw=true)
+![Flujos de páginas para eliminar contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Eliminar%20Eventos%20v2.png)
