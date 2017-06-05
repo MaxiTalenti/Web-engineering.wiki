@@ -1,6 +1,6 @@
 **Flujo de estados de usuarios**
 
-![Flujo de estados de usuarios](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Flujo%20de%20estados%20de%20usuarios%20v2.png)
+![Flujo de estados de usuarios](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Flujo%20de%20estados%20de%20usuarios%20v3.png)
 
 
 
