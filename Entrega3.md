@@ -15,11 +15,11 @@ Un evento puede pasar a “Eliminado” por acción del mismo usuario o moderado
 
 **_Flujos de páginas para crear contenido_**
 
-![Flujos de páginas para crear contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Crear%20Evento%20v2.png)
+![Flujos de páginas para crear contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Crear%20Evento%20v3.png)
 
 **_Flujos de páginas para modificar contenido_**
 
-![Flujos de páginas para modificar contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Editar%20Evento%20v2.png)
+![Flujos de páginas para modificar contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Editar%20Evento%20v3.png)
 
 **_Flujos de páginas para eliminar contenido_**
 
