@@ -1,4 +1,4 @@
-1. Aplicación Web que permite a usuarios crear y compartir eventos, brindar detalles del mismo y especificar lugar y horarios. Además brinda la posibilidad de buscar eventos de interés filtrando por cercanía y por temática deseada. La aplicación brindará la posibilidad de consultar información histórica de dicho evento, es decir, en caso de que sea un evento que se lleva a cabo por ejemplo una vez por año, los usuario podrán consultar opiniones y puntuación de las anteriores ediciones. Se espera que esta aplicación brinde información sobre posibles acontecimientos de interés para quienes accedan a ella, como así también la posibilidad de opinar y puntuar sobre la experiencia en el mismo. 
+1. Aplicación Web que permite a usuarios crear y compartir eventos, brindar detalles del mismo y especificar lugar y horarios. Además brinda la posibilidad de buscar eventos de interés filtrando por cercanía y por temática deseada. Se espera que esta aplicación brinde información sobre posibles acontecimientos de interés para quienes accedan a ella, como así también la posibilidad de opinar y puntuar sobre la experiencia en el mismo. 
 2.
 * **Online**:
   * Eventos de Facebook:
