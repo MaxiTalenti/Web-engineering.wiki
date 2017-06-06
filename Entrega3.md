@@ -7,7 +7,7 @@
 
 ![Flujo de estados del contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Estados%20de%20Eventos%20v3.png)
 
-Cuando se crea un evento éste se inicia en estado “Inhabilitado”, si la publicación se encuentra entre las 5 primeras creaciones del usuario el administrador debe de habilitar el evento, caso contrario pasará a estado “Habilitado” de forma automática.
+Cuando se crea un evento éste se inicia en estado “Inhabilitado”, si la publicación se encuentra entre las 6 primeras creaciones del usuario el administrador debe de habilitar el evento, caso contrario pasará a estado “Habilitado” de forma automática.
 
 Si un evento recibe al menos una denuncia por parte de otros usuarios pasa a “Reportado”, el mismo puede volver a “Habilitado” por acción del Administrador. 
 
