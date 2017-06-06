@@ -23,4 +23,4 @@ Un evento puede pasar a “Eliminado” por acción del mismo usuario o Administ
 
 **_Flujos de páginas para eliminar contenido_**
 
-![Flujos de páginas para eliminar contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Eliminar%20Eventos%20v2.png)
+![Flujos de páginas para eliminar contenido](https://github.com/MaxiTalenti/IngenieriaWeb/blob/master/Eliminar%20Eventos%20v3.png)
